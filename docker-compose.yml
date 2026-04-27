@@ -1,4 +1,3 @@
-version: "3.8" # Docker Compose file format
 services:
   postgres:
     image: postgres:15 # Pull Docker image for PostgreSQL version 15
@@ -10,7 +9,10 @@ services:
       POSTGRES_PASSWORD: password
     ports:
       # Listen to 5433 port on local then forward to 5432 in container
-      - "5433:5432"
+      - "5434:5432"
     volumes:
-      # The path for a persist storage in local host
+      # The path for a persist storage in local
       - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data: # Define a named volume for PostgreSQL data persistence
