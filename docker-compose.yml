@@ -1,0 +1,16 @@
+version: "3.8" # Docker Compose file format
+services:
+  postgres:
+    image: postgres:15 # Pull Docker image for PostgreSQL version 15
+    environment:
+      POSTGRES_DB: kpi_tracking # Create a database named 'kpi_tracking'
+      POSTGRES_USER: postgres # Sets the default superuser to 'postgres'
+
+      # Sets the password for the 'postgres' user to 'password'. Inside production, it's better to use a stronger password
+      POSTGRES_PASSWORD: password
+    ports:
+      # Listen to 5433 port on local then forward to 5432 in container
+      - "5433:5432"
+    volumes:
+      # The path for a persist storage in local host
+      - postgres_data:/var/lib/postgresql/data
