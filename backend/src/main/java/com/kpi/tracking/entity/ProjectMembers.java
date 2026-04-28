@@ -4,7 +4,6 @@ import jakarta.persistence.*;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 import lombok.AllArgsConstructor;
-import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "project_members")
@@ -19,7 +18,7 @@ public class ProjectMembers {
 
     @ManyToOne
     @JoinColumn(name = "project_id")
-    private Project project;
+    private Projects projects;
 
     @ManyToOne
     @JoinColumn(name = "user_id")
