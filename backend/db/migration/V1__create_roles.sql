@@ -1,0 +1,12 @@
+CREATE TABLE roles (
+    id SERIAL PRIMARY KEY,
+    role_name VARCHAR(50) NOT NULL UNIQUE,
+    is_custom BOOLEAN DEFAULT FALSE,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+INSERT INTO roles (role_name, is_custom) VALUES
+('ADMIN', FALSE),
+('PD', FALSE),
+('PM', FALSE),
+('BA', FALSE),
+('QA', FALSE);

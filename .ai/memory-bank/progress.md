@@ -2,26 +2,33 @@
 
 ## Build Status
 
-**Phase: Planning/Setup**
+**Phase: Backend Scaffold Complete**
 
-Memory bank updated with new requirements. Nothing built yet.
+Spring Boot project scaffolded. Entities and migrations created. Not yet compiled/tested.
 
 ## What Works
 
-- Memory bank documentation complete with new requirements
+- Memory bank documentation complete
+- Spring Boot 4.0.6 project scaffolded
+- Docker PostgreSQL running on port 5434
+- 8 JPA entity classes created
+- JpaConfig with @EnableJpaAuditing
+- 9 Flyway migration files (V1-V9)
 
 ## What's Left to Build
 
 ### Backend
-- [ ] Spring Boot project scaffold
-- [ ] PostgreSQL schema (users, roles, kras, metrics + existing tables)
-- [ ] JWT authentication filter
-- [ ] BCrypt password encoding
+- [x] Spring Boot project scaffold
+- [x] JPA entity classes (8 entities)
+- [x] JpaConfig for auditing
+- [x] Flyway migration files (V1-V9)
+- [ ] application.properties configuration
+- [ ] Test build compiles successfully
+- [ ] Verify Flyway migrations run
+- [ ] Repository interfaces (Spring Data JPA)
+- [ ] JWT authentication (Spring Security + BCrypt)
 - [ ] Auth controller (login endpoint)
-- [ ] Role controller (CRUD, Admin only)
-- [ ] KRA controller (CRUD, Admin only)
-- [ ] Metric controller (CRUD, Admin only)
-- [ ] User controller (create user, Admin only)
+- [ ] Role/KRA/Metric/User controllers (Admin CRUD)
 - [ ] Project/Member/Evaluation controllers
 - [ ] Scoring calculation service
 - [ ] Input validation
@@ -38,9 +45,11 @@ Memory bank updated with new requirements. Nothing built yet.
 - [ ] API integration layer
 
 ### Database
-- [ ] Schema creation script (all 7 tables)
-- [ ] Seed data for default roles
-- [ ] Seed data for default KRAs/metrics
+- [x] Docker PostgreSQL container running
+- [x] Flyway migration files created
+- [x] Seed data for default roles (V1)
+- [x] Seed data for default KRAs (V9)
+- [ ] Verify migrations execute on first startup
 
 ## Known Issues
 
@@ -50,5 +59,7 @@ None yet.
 
 | Date | Change |
 |------|--------|
-| 2026-04-25 | Memory bank created, project scope defined |
-| 2026-04-25 | Added login system, custom roles, Master Setup |
+| 2026-04-27 | Memory bank created, project scope defined |
+| 2026-04-27 | Added login system, custom roles, Master Setup |
+| 2026-04-27 | Docker PostgreSQL setup, initial commit |
+| 2026-04-28 | Spring Boot scaffold, entities, Flyway migrations |

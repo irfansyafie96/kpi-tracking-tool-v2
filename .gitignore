@@ -1,7 +1,6 @@
 # Java
 backend/target/
 backend/*.jar
-backend/.mvn/
 
 # React
 frontend/node_modules/
