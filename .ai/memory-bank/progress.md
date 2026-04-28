@@ -53,7 +53,11 @@ Spring Boot project scaffolded. Entities and migrations created. Not yet compile
 
 ## Known Issues
 
-None yet.
+- Migration files were initially in wrong location (backend/db/migration/) - moved to correct location (backend/src/main/resources/db/migration/)
+
+## Fixes Applied
+
+- 2026-04-28: Fixed Flyway migration files location from backend/db/migration/ to backend/src/main/resources/db/migration/ (Spring Boot expects resources path)
 
 ## Evolution Log
 
